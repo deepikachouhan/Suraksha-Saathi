@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Suraksha Saathi shield">
+  <defs>
+    <linearGradient id="bg" x1="40" y1="24" x2="460" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#27c2e8"/>
+      <stop offset=".52" stop-color="#3678d2"/>
+      <stop offset="1" stop-color="#795fd1"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="128" y1="86" x2="381" y2="421" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" stop-opacity=".97"/>
+      <stop offset="1" stop-color="#d8f5ff" stop-opacity=".78"/>
+    </linearGradient>
+    <filter id="glow" x="70" y="48" width="372" height="425" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+  </defs>
+  <rect width="512" height="512" rx="118" fill="#07152d"/>
+  <rect x="18" y="18" width="476" height="476" rx="105" fill="url(#bg)"/>
+  <path d="M256 85 376 130v87c0 84-50 151-120 197-70-46-120-113-120-197v-87l120-45Z" fill="#b9f0ff" fill-opacity=".4" filter="url(#glow)"/>
+  <path d="M256 94 367 135v81c0 78-45 140-111 184-66-44-111-106-111-184v-81l111-41Z" fill="url(#shield)" fill-opacity=".16" stroke="url(#shield)" stroke-width="15" stroke-linejoin="round"/>
+  <path d="m205 258 36 36 74-79" fill="none" stroke="#fff" stroke-width="25" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m401 111 7 17 17 7-17 7-7 17-7-17-17-7 17-7 7-17Z" fill="#e4faff"/>
+</svg>

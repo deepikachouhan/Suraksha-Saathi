@@ -1,0 +1,12 @@
+services:
+  suraksha-saathi:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "127.0.0.1:${HOST_PORT:-3000}:3000"
+    environment:
+      PORT: "3000"
+      SARVAM_API_KEY: ${SARVAM_API_KEY:-}
+    restart: unless-stopped
+    init: true

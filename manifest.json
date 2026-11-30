@@ -1,0 +1,23 @@
+{
+  "id": "/",
+  "name": "Suraksha Saathi — Digital Safety Companion",
+  "short_name": "Suraksha Saathi",
+  "description": "A calm companion for spotting fraud warning signs and finding safe next steps.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait-primary",
+  "background_color": "#07152d",
+  "theme_color": "#07152d",
+  "lang": "en-IN",
+  "categories": ["education", "utilities"],
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
